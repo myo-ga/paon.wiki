@@ -1,5 +1,3 @@
-# Event API
-
 ## /event/store
 イベントの登録と更新を行う
 
