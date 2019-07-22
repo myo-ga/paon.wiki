@@ -75,8 +75,8 @@
   },
   eventMember: {
     member0: {
-      name: 'name0',
-      days: {
+      memberName: 'name0',
+      memberDays: {
         day0: 0,
         day1: 1,
         day2: 0,
@@ -84,8 +84,8 @@
       }
     },
     member1: {
-      name: 'name1',
-      days: {
+      memberName: 'name1',
+      memberDays: {
         day0: 2,
         day1: 1,
         day2: 2,
