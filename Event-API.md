@@ -2,7 +2,7 @@
 イベントの登録と更新を行う
 
 ### リクエスト
-`POST http://hogehoge.hoge/events/store`
+`POST http://hogehoge.hoge/event/store`
 
 ### パラメータ
 |パラメータ名|説明|例|
@@ -30,7 +30,7 @@
 イベントの削除を行う
 
 ### リクエスト
-`POST http://hogehoge.hoge/events/delete`
+`POST http://hogehoge.hoge/event/delete`
 
 ### パラメータ
 |パラメータ名|説明|例|
@@ -53,7 +53,7 @@
 イベントの参照を行う
 
 ### リクエスト
-`GET http://hogehoge.hoge/events/get`
+`GET http://hogehoge.hoge/event/get`
 
 ### パラメータ
 |パラメータ名|説明|例|
