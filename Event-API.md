@@ -14,7 +14,7 @@
 |eventName|イベント名||
 |eventMemo|イベントのメモ||
 |eventAddDays|イベントの追加日.複数指定の場合は改行で区切る.|2019/12/01 19:00¥n2019/12/02 20:00|
-|eventDelDays|削除するイベントのキー名.複数指定の場合は改行で区切る.|kouho0¥nkouho1¥nkouho2|
+|eventDelDays|削除するイベントのキー名.複数指定の場合は改行で区切る.|day0¥nday1¥nday2|
 |eventLocation|イベントの地図情報||
 
 ### レスポンス
