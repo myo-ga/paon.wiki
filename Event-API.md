@@ -73,9 +73,9 @@
     day2: '2019/10/20 11:00',
     day3: '2019/11/04 20:00'
   },
-  eventMember: [
-    {
-      name: 'name1',
+  eventMember: {
+    member0: {
+      name: 'name0',
       days: {
         day0: 0,
         day1: 1,
@@ -83,8 +83,8 @@
         day3: 2,
       }
     },
-    {
-      name: 'name2',
+    member1: {
+      name: 'name1',
       days: {
         day0: 2,
         day1: 1,
@@ -92,7 +92,7 @@
         day3: 2,
       }
     },
-  ]
+  }
 }
 ```  
 エラー時は未定。
