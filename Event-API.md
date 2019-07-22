@@ -1,6 +1,6 @@
 # Event API
 
-## /events/store
+## /event/store
 イベントの登録と更新を行う
 
 ### リクエスト
@@ -28,7 +28,7 @@
 ```
 エラー時は未定。
 
-## /events/delete
+## /event/delete
 イベントの削除を行う
 
 ### リクエスト
@@ -51,7 +51,7 @@
 ```
 エラー時は未定。
 
-## /events/get
+## /event/get
 イベントの参照を行う
 
 ### リクエスト
