@@ -1,22 +1,24 @@
-## /event/store
-イベントの登録と更新を行う
+## /event/create
+イベントの登録を行う
 
 ### リクエスト
-`POST http://hogehoge.hoge/event/store`
+`POST http://hogehoge.hoge/event/create`
 
 ### パラメータ
 |パラメータ名|説明|例|
 |-|-|-|
-|id|イベントID.登録時は0を指定する.更新時は対象のイベントIDを指定する||
-|rev|イベントのリビジョン||
-|eventName|イベント名||
-|eventMemo|イベントのメモ||
-|eventAddDays|イベントの追加日.複数指定の場合は改行で区切る.|2019/12/01 19:00¥n2019/12/02 20:00|
-|eventDelDays|削除するイベントのキー名.複数指定の場合は改行で区切る.|day0¥nday1¥nday2|
-|eventLocation|イベントの地図情報||
+|eventName|イベント名|忘年会|
+|eventMemo|イベントのメモ|年末なので飲みましょう|
+|eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019/12/01 19:00,2019/12/02 20:00|
+|storeId|店舗ID|abc123|
+|storeLatitude|店舗緯度|N12.12|
+|storeLongitude|店舗経度|E135.135|
+|storeName|店舗名|ほげほげ居酒屋|
+|storeAddress|店舗住所|東京都ほげほげ|
+|storeUrl|店舗URL|http://hogehoge.hoge|
 
 ### レスポンス
-登録、更新成功時は下記を返す。  
+登録成功時は下記を返す。  
 ```
 {
   ok: true,
@@ -25,6 +27,40 @@
 }
 ```
 エラー時は未定。
+
+## /event/update
+イベントの更新を行う
+
+### リクエスト
+`POST http://hogehoge.hoge/event/update`
+
+### パラメータ
+|パラメータ名|説明|例|
+|-|-|-|
+|id|イベントID|id123|
+|rev|リビジョン番号|rev123|
+|eventName|イベント名|忘年会|
+|eventMemo|イベントのメモ|年末なので飲みましょう|
+|eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019/12/01 19:00,2019/12/02 20:00|
+|eventDelDays|イベントの削除日|day0,day2|
+|storeId|店舗ID|abc123|
+|storeLatitude|店舗緯度|N12.12|
+|storeLongitude|店舗経度|E135.135|
+|storeName|店舗名|ほげほげ居酒屋|
+|storeAddress|店舗住所|東京都ほげほげ|
+|storeUrl|店舗URL|http://hogehoge.hoge|
+
+### レスポンス
+更新成功時は下記を返す。  
+```
+{
+  ok: true,
+  id: 'xxxxxxxxxxxxxxx',
+  rev: 'xxxxxxxxxxxxxx'
+}
+```
+エラー時は未定。
+
 
 ## /event/delete
 イベントの削除を行う
@@ -64,6 +100,8 @@
 参照成功時は下記を返す 
 ```
 {
+  id: 'id',
+  rev: 'rev',
   eventName: 'eventName',
   eventMemo: 'eventMemo',
   eventLocation: 'eventLocation',
@@ -80,7 +118,7 @@
         day0: 0,
         day1: 1,
         day2: 0,
-        day3: 2,
+        day3: 3,
       }
     },
     member1: {
@@ -91,8 +129,14 @@
         day2: 2,
         day3: 2,
       }
-    },
-  }
+    }
+  },
+  storeId: 'storeId',
+  storeLatitude: 'N12.12',
+  storeLongitude: 'E123.123',
+  storeName: 'storeName',
+  storeAddress: 'storeAddress',
+  storeUrl: 'storeUrl'
 }
 ```  
 エラー時は未定。
