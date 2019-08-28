@@ -104,14 +104,15 @@
   rev: 'rev',
   eventName: 'eventName',
   eventMemo: 'eventMemo',
-  eventLocation: 'eventLocation',
+  eventLatitude: 'eventLocation',
+  eventLongitude: 'eventLongitude',
   eventDays: {
     day0: '2019/07/01 19:00',
     day1: '2019/12/05 18:00',
     day2: '2019/10/20 11:00',
     day3: '2019/11/04 20:00'
   },
-  eventMember: {
+  eventMembers: {
     member0: {
       memberName: 'name0',
       memberDays: {
