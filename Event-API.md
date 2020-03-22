@@ -45,7 +45,7 @@
 |eventDelDays|イベントの削除日|day0,day2|
 |storeId|店舗ID|abc123|
 |storeLatitude|店舗緯度|N12.12|
-|storeLongitude|店舗経度|E135.135|
+|storeLongitude|店舗経度|E135.13|
 |storeName|店舗名|ほげほげ居酒屋|
 |storeAddress|店舗住所|東京都ほげほげ|
 |storeUrl|店舗URL|http://hogehoge.hoge|
@@ -128,7 +128,7 @@
         day0: "UnKnown",
         day1: "OK",
         day2: "NG",
-        day3: "UNKnown",
+        day3: "UnKnown",
       }
     }
   },
