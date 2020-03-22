@@ -118,7 +118,7 @@
       memberDays: {
         day0: "OK",
         day1: "NG",
-        day2: "OK",
+        day2: "None",
         day3: "UnKnown,
       }
     },
