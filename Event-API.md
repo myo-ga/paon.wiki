@@ -12,7 +12,7 @@
 |eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019/12/01 19:00,2019/12/02 20:00|
 |storeId|店舗ID|abc123|
 |storeLatitude|店舗緯度|N12.12|
-|storeLongitude|店舗経度|E135.135|
+|storeLongitude|店舗経度|E135.13|
 |storeName|店舗名|ほげほげ居酒屋|
 |storeAddress|店舗住所|東京都ほげほげ|
 |storeUrl|店舗URL|http://hogehoge.hoge|
@@ -116,25 +116,25 @@
     member0: {
       memberName: 'name0',
       memberDays: {
-        day0: 0,
-        day1: 1,
-        day2: 0,
-        day3: 3,
+        day0: "OK",
+        day1: "NG",
+        day2: "OK",
+        day3: "UnKnown,
       }
     },
     member1: {
       memberName: 'name1',
       memberDays: {
-        day0: 2,
-        day1: 1,
-        day2: 2,
-        day3: 2,
+        day0: "UnKnown",
+        day1: "OK",
+        day2: "NG",
+        day3: "UNKnown",
       }
     }
   },
   storeId: 'storeId',
   storeLatitude: 'N12.12',
-  storeLongitude: 'E123.123',
+  storeLongitude: 'E123.12',
   storeName: 'storeName',
   storeAddress: 'storeAddress',
   storeUrl: 'storeUrl'
