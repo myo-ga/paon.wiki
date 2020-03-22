@@ -9,7 +9,7 @@
 |-|-|-|
 |eventName|イベント名|忘年会|
 |eventMemo|イベントのメモ|年末なので飲みましょう|
-|eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019/12/01 19:00,2019/12/02 20:00|
+|eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019-12-01 19:00,2019-12-02 20:00|
 |storeId|店舗ID|abc123|
 |storeLatitude|店舗緯度|N12.12|
 |storeLongitude|店舗経度|E135.13|
@@ -41,7 +41,7 @@
 |rev|リビジョン番号|rev123|
 |eventName|イベント名|忘年会|
 |eventMemo|イベントのメモ|年末なので飲みましょう|
-|eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019/12/01 19:00,2019/12/02 20:00|
+|eventAddDays|イベントの追加日.複数指定の場合は「,」で区切る.|2019-12-01 19:00,2019-12-02 20:00|
 |eventDelDays|イベントの削除日|day0,day2|
 |storeId|店舗ID|abc123|
 |storeLatitude|店舗緯度|N12.12|
@@ -107,10 +107,10 @@
   eventLatitude: 'eventLocation',
   eventLongitude: 'eventLongitude',
   eventDays: {
-    day0: '2019/07/01 19:00',
-    day1: '2019/12/05 18:00',
-    day2: '2019/10/20 11:00',
-    day3: '2019/11/04 20:00'
+    day0: '2019-07-01 19:00',
+    day1: '2019-12-05 18:00',
+    day2: '2019-10-20 11:00',
+    day3: '2019-11-04 20:00'
   },
   eventMembers: {
     member0: {
