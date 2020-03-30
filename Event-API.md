@@ -26,7 +26,34 @@
   rev: 'xxxxxxxxxxxxxx'
 }
 ```
-エラー時は未定。
+エラー時は下記を返す。
+```
+{
+  ok: false,
+  type: 'xxxxxxxxxxxxx',
+  erros: [
+     {msg: 'xxxxxxxxxx'}
+      :
+  ]
+}
+```
+typeに入る文字列は下記になる
+|文字列|説明|
+|-|-|
+|validation error|入力チェックのエラー|
+|record create error|DBレコードの作成に失敗|
+
+errorsにはエラー内容の詳細をObjectの配列で格納する。エラー内容が複数あれば、Objectも複数になる。  
+Objectの内容は下記になる。
+|プロパティ|値|説明|備考|
+|-|-|-|-|
+|msg||エラーの詳細|
+||Date format is invalid.|指定された日付のフォーマットが不正である|
+||Date is not existed.|指定された現実には存在しない日付である|
+||Parameter is undefined.|APIの発行に必要なパラメータが指定されていない|
+|value||エラーになったパラメータ(param)の値|validation errorのときのみ存在する|
+|param||エラーになったパラメータ名|validation errorのときのみ存在する|
+|location||エラーが発生した区分|validatoin errorのときのみ存在する|
 
 ## /event/update
 イベントの更新を行う
