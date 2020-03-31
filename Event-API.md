@@ -32,28 +32,28 @@
   ok: false,
   type: 'xxxxxxxxxxxxx',
   erros: [
-     {msg: 'xxxxxxxxxx'}
+     {msg:'xxx', value:'xxx', param:'xxx', location:'xxx'},
       :
   ]
 }
 ```
-typeに入る文字列は下記になる
-|文字列|説明|
-|-|-|
-|validation error|入力チェックのエラー|
-|record create error|DBレコードの作成に失敗|
-
-errorsにはエラー内容の詳細をObjectの配列で格納する。エラー内容が複数あれば、Objectも複数になる。  
-Objectの内容は下記になる。
 |プロパティ|値|説明|備考|
 |-|-|-|-|
-|msg||エラーの詳細|
-||Date format is invalid.|指定された日付のフォーマットが不正である|
-||Date is not existed.|指定された現実には存在しない日付である|
-||Parameter is undefined.|APIの発行に必要なパラメータが指定されていない|
-|value||エラーになったパラメータ(param)の値|validation errorのときのみ存在する|
-|param||エラーになったパラメータ名|validation errorのときのみ存在する|
-|location||エラーが発生した区分|validatoin errorのときのみ存在する|
+|ok||APIの成功/失敗を表す||
+||true|APIの成功||
+||false|APIの失敗||
+|id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
+|type||APIの失敗理由の種別を表す|API失敗時のみ|
+||validation error|パラメータの値が正しくない||
+||record create error|DBレコード作成に失敗||
+|errors||エラーの理由のObjectの配列で表す|API失敗時のみ|
+|msg||エラー理由のメッセージ|API失敗時のみ|
+||Invalid value|入力された値が正しくない||
+||Undefined parameter|APIに必要なパラメータがない||
+|value||エラーになったパラメータ(param)の値|API失敗時のみ。validation errorのみ|
+|param||エラーになったパラメータ名|API失敗時のみ。validation errorのみ|
+|location||エラーが発生した区分|API失敗時のみ。validation errorのみ|
 
 ## /event/update
 イベントの更新を行う
@@ -86,7 +86,40 @@ Objectの内容は下記になる。
   rev: 'xxxxxxxxxxxxxx'
 }
 ```
-エラー時は未定。
+
+エラー時は下記を返す。
+```
+{
+  ok: false,
+  type: 'xxxxxxxxxxxxx',
+  erros: [
+     {msg:'xxx', value:'xxx', param:'xxx', location:'xxx'},
+      :
+  ]
+}
+```
+
+|プロパティ|値|説明|備考|
+|-|-|-|-|
+|ok||APIの成功/失敗を表す||
+||true|APIの成功||
+||false|APIの失敗||
+|id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
+|type||APIの失敗理由の種別を表す|API失敗時のみ|
+||validation error|パラメータの値が正しくない||
+||record update error|DBレコード更新に失敗||
+|errors||エラーの理由のObjectの配列で表す|API失敗時のみ|
+|msg||エラー理由のメッセージ|API失敗時のみ|
+||Invalid value|入力された値が正しくない||
+||Undefined parameter|APIに必要なパラメータがない||
+||Empty id|idの指定が空である||
+||Invalid rev format|revの指定が正しくない||
+||Document update conflict.|過去のリビジョンで更新を試みている||
+||missing|指定されたidのレコードが存在しない||
+|value||エラーになったパラメータ(param)の値|API失敗時のみ。validation errorのみ|
+|param||エラーになったパラメータ名|API失敗時のみ。validation errorのみ|
+|location||エラーが発生した区分|API失敗時のみ。validation errorのみ|
 
 
 ## /event/delete
