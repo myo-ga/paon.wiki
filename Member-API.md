@@ -22,7 +22,35 @@
   rev: 'xxxxxxxxxxxxxx'
 }
 ```
-エラー時は未定。
+エラー時は下記を返す。
+```
+{
+  ok: false,
+  type: 'xxxxxxxxxxxxx',
+  erros: [
+     {msg:'xxx', value:'xxx', param:'xxx', location:'xxx'},
+      :
+  ]
+}
+```
+|プロパティ|値|説明|備考|
+|-|-|-|-|
+|ok||APIの成功/失敗を表す||
+||true|APIの成功||
+||false|APIの失敗||
+|id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
+|type||APIの失敗理由の種別を表す|API失敗時のみ|
+||validation error|パラメータの値が正しくない||
+||record create error|DBレコード作成に失敗||
+|errors||エラーの理由のObjectの配列で表す|API失敗時のみ|
+|msg||エラー理由のメッセージ|API失敗時のみ|
+||Invalid value|入力された値が正しくない||
+||Empty id|idの指定が空である||
+||missing|指定されたidは存在しない||
+|value||エラーになったパラメータ(param)の値|API失敗時のみ。validation errorのみ|
+|param||エラーになったパラメータ名|API失敗時のみ。validation errorのみ|
+|location||エラーが発生した区分|API失敗時のみ。validation errorのみ|
 
 ## /member/update
 参加者の更新を行う
@@ -49,9 +77,36 @@
   rev: 'xxxxxxxxxxxxxx'
 }
 ```
-エラー時は未定。
-
-
+エラー時は下記を返す。
+```
+{
+  ok: false,
+  type: 'xxxxxxxxxxxxx',
+  erros: [
+     {msg:'xxx', value:'xxx', param:'xxx', location:'xxx'},
+      :
+  ]
+}
+```
+|プロパティ|値|説明|備考|
+|-|-|-|-|
+|ok||APIの成功/失敗を表す||
+||true|APIの成功||
+||false|APIの失敗||
+|id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
+|type||APIの失敗理由の種別を表す|API失敗時のみ|
+||validation error|パラメータの値が正しくない||
+||record update error|DBレコード更新に失敗||
+|errors||エラーの理由のObjectの配列で表す|API失敗時のみ|
+|msg||エラー理由のメッセージ|API失敗時のみ|
+||Invalid value|入力された値が正しくない||
+||Empty id|idの指定が空である||
+||missing|指定されたidは存在しない||
+||memberId does not exist|指定されたmemberIdが存在しない||
+|value||エラーになったパラメータ(param)の値|API失敗時のみ。validation errorのみ|
+|param||エラーになったパラメータ名|API失敗時のみ。validation errorのみ|
+|location||エラーが発生した区分|API失敗時のみ。validation errorのみ|
 
 
 ## /member/delete
@@ -76,4 +131,34 @@
   rev: 'xxxxxxxxxxxxxx'
 }
 ```
-エラー時は未定。
+エラー時は下記を返す。
+```
+{
+  ok: false,
+  type: 'xxxxxxxxxxxxx',
+  erros: [
+     {msg:'xxx', value:'xxx', param:'xxx', location:'xxx'},
+      :
+  ]
+}
+```
+|プロパティ|値|説明|備考|
+|-|-|-|-|
+|ok||APIの成功/失敗を表す||
+||true|APIの成功||
+||false|APIの失敗||
+|id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
+|type||APIの失敗理由の種別を表す|API失敗時のみ|
+||validation error|パラメータの値が正しくない||
+||record delete error|DBレコード削除に失敗||
+|errors||エラーの理由のObjectの配列で表す|API失敗時のみ|
+|msg||エラー理由のメッセージ|API失敗時のみ|
+||Invalid value|入力された値が正しくない||
+||Empty id|idの指定が空である||
+||missing|指定されたidは存在しない||
+||memberId does not exist|指定されたmemberIdが存在しない||
+|value||エラーになったパラメータ(param)の値|API失敗時のみ。validation errorのみ|
+|param||エラーになったパラメータ名|API失敗時のみ。validation errorのみ|
+|location||エラーが発生した区分|API失敗時のみ。validation errorのみ|
+
