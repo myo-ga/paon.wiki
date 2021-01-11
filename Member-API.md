@@ -8,7 +8,6 @@
 |パラメータ名|説明|例|
 |-|-|-|
 |id|イベントID||
-|rev|リビジョン番号||
 |memberName|参加者名||
 |memberComment|参加者コメント||
 |dayN|候補日に対して、候補なし("None"),○("OK"),△("UnKnown"),×("NG")を指定する.N=0以上の整数.候補日の数だけ指定する||
@@ -39,7 +38,6 @@
 ||true|APIの成功||
 ||false|APIの失敗||
 |id||DBレコードのidを表す|API成功時のみ|
-|rev||DBレコードのリビジョンを表す|API成功時のみ|
 |type||APIの失敗理由の種別を表す|API失敗時のみ|
 ||validation error|パラメータの値が正しくない||
 ||record create error|DBレコード作成に失敗||
@@ -62,7 +60,6 @@
 |パラメータ名|説明|例|
 |-|-|-|
 |id|イベントID|id123|
-|rev|リビジョン番号|rev123|
 |memberId|メンバーID|member0|
 |memberName|参加者名|やはぎ|
 |memberComment|参加者コメント|楽しみにしてます|
@@ -94,7 +91,6 @@
 ||true|APIの成功||
 ||false|APIの失敗||
 |id||DBレコードのidを表す|API成功時のみ|
-|rev||DBレコードのリビジョンを表す|API成功時のみ|
 |type||APIの失敗理由の種別を表す|API失敗時のみ|
 ||validation error|パラメータの値が正しくない||
 ||record update error|DBレコード更新に失敗||
@@ -148,7 +144,6 @@
 ||true|APIの成功||
 ||false|APIの失敗||
 |id||DBレコードのidを表す|API成功時のみ|
-|rev||DBレコードのリビジョンを表す|API成功時のみ|
 |type||APIの失敗理由の種別を表す|API失敗時のみ|
 ||validation error|パラメータの値が正しくない||
 ||record delete error|DBレコード削除に失敗||
