@@ -38,6 +38,7 @@
 ||true|APIの成功||
 ||false|APIの失敗||
 |id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
 |type||APIの失敗理由の種別を表す|API失敗時のみ|
 ||validation error|パラメータの値が正しくない||
 ||record create error|DBレコード作成に失敗||
@@ -91,6 +92,7 @@
 ||true|APIの成功||
 ||false|APIの失敗||
 |id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
 |type||APIの失敗理由の種別を表す|API失敗時のみ|
 ||validation error|パラメータの値が正しくない||
 ||record update error|DBレコード更新に失敗||
@@ -115,7 +117,6 @@
 |パラメータ名|説明|例|
 |-|-|-|
 |id|イベントID.||
-|rev|イベントのリビジョン||
 |memberId|参加者ID|member0|
 
 ### レスポンス
@@ -144,6 +145,7 @@
 ||true|APIの成功||
 ||false|APIの失敗||
 |id||DBレコードのidを表す|API成功時のみ|
+|rev||DBレコードのリビジョンを表す|API成功時のみ|
 |type||APIの失敗理由の種別を表す|API失敗時のみ|
 ||validation error|パラメータの値が正しくない||
 ||record delete error|DBレコード削除に失敗||
