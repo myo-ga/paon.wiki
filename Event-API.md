@@ -201,6 +201,7 @@
   eventMembers: {
     member0: {
       memberName: 'name0',
+      memberComment: 'comment',
       memberDays: {
         day0: "OK",
         day1: "NG",
@@ -210,6 +211,7 @@
     },
     member1: {
       memberName: 'name1',
+      memberComment: 'comment',
       memberDays: {
         day0: "UnKnown",
         day1: "OK",
