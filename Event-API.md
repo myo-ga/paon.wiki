@@ -251,7 +251,7 @@
 ||record refer error|DBレコード参照に失敗||
 |errors||エラーの理由のObjectの配列で表す|API失敗時のみ|
 |msg||エラー理由のメッセージ|API失敗時のみ|
-||Invalid value|入力された値が正しくない||
+||Document update conflict.|過去に存在したid/revを削除した||
 ||Empty id|idの指定が空である||
 ||missing|指定されたidのレコードが存在しない||
 |value||エラーになったパラメータ(param)の値|API失敗時のみ。validation errorのみ|
